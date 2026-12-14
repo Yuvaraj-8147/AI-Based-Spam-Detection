@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scikit-learn
+torch
+transformers
+nltk
+matplotlib
+seaborn
+joblib
+requests
+tqdm
+nbformat
+ipykernel

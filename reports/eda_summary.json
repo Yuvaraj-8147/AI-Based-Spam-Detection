@@ -1,0 +1,191 @@
+{
+  "raw_dataset": {
+    "source_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\data\\spam.csv",
+    "raw_total_rows": 5574,
+    "raw_ham_count": 4827,
+    "raw_spam_count": 747,
+    "raw_missing_labels": 0,
+    "raw_missing_messages": 0
+  },
+  "cleaning_stats": {
+    "initial_rows": 5574,
+    "missing_or_invalid_removed": 0,
+    "empty_messages_removed": 0,
+    "duplicates_removed": 414,
+    "cleaned_total_rows": 5160,
+    "cleaned_ham_count": 4518,
+    "cleaned_spam_count": 642
+  },
+  "cleaned_dataset": {
+    "total_messages": 5160,
+    "spam_messages": 642,
+    "ham_messages": 4518,
+    "spam_percentage": 12.44,
+    "ham_percentage": 87.56,
+    "spam_to_ham_ratio": 0.1421
+  },
+  "length_stats": {
+    "overall": {
+      "avg_chars": 79.06,
+      "median_chars": 61.0,
+      "min_chars": 2,
+      "max_chars": 910,
+      "std_chars": 58.2,
+      "avg_words": 15.41,
+      "median_words": 12.0
+    },
+    "spam": {
+      "avg_chars": 137.41,
+      "median_chars": 148.0,
+      "min_chars": 13,
+      "max_chars": 223,
+      "std_chars": 29.98,
+      "avg_words": 23.7,
+      "median_words": 25.0
+    },
+    "ham": {
+      "avg_chars": 70.77,
+      "median_chars": 53.0,
+      "min_chars": 2,
+      "max_chars": 910,
+      "std_chars": 56.47,
+      "avg_words": 14.23,
+      "median_words": 11.0
+    }
+  },
+  "top_spam_words": [
+    {
+      "word": "call",
+      "count": 315
+    },
+    {
+      "word": "free",
+      "count": 192
+    },
+    {
+      "word": "txt",
+      "count": 139
+    },
+    {
+      "word": "stop",
+      "count": 116
+    },
+    {
+      "word": "text",
+      "count": 109
+    },
+    {
+      "word": "mobile",
+      "count": 107
+    },
+    {
+      "word": "reply",
+      "count": 96
+    },
+    {
+      "word": "claim",
+      "count": 95
+    },
+    {
+      "word": "www",
+      "count": 81
+    },
+    {
+      "word": "prize",
+      "count": 79
+    },
+    {
+      "word": "get",
+      "count": 70
+    },
+    {
+      "word": "cash",
+      "count": 64
+    },
+    {
+      "word": "new",
+      "count": 64
+    },
+    {
+      "word": "send",
+      "count": 59
+    },
+    {
+      "word": "uk",
+      "count": 59
+    }
+  ],
+  "top_ham_words": [
+    {
+      "word": "get",
+      "count": 301
+    },
+    {
+      "word": "ok",
+      "count": 256
+    },
+    {
+      "word": "go",
+      "count": 248
+    },
+    {
+      "word": "got",
+      "count": 228
+    },
+    {
+      "word": "know",
+      "count": 226
+    },
+    {
+      "word": "like",
+      "count": 224
+    },
+    {
+      "word": "good",
+      "count": 217
+    },
+    {
+      "word": "come",
+      "count": 215
+    },
+    {
+      "word": "time",
+      "count": 193
+    },
+    {
+      "word": "call",
+      "count": 192
+    },
+    {
+      "word": "day",
+      "count": 191
+    },
+    {
+      "word": "love",
+      "count": 186
+    },
+    {
+      "word": "going",
+      "count": 164
+    },
+    {
+      "word": "want",
+      "count": 162
+    },
+    {
+      "word": "lor",
+      "count": 159
+    }
+  ],
+  "observations": [
+    "The raw dataset contains 5,574 messages (4,827 Ham, 747 Spam). After removing 0 missing/invalid rows and 414 duplicate messages, 5,160 unique messages remain.",
+    "The dataset is class-imbalanced: Spam accounts for 12.44% (642 messages) and Ham accounts for 87.56% (4,518 messages), giving a Spam-to-Ham ratio of 0.1421 (about 1:7.0).",
+    "Spam messages are substantially longer on average (137.4 characters / 23.7 words) than Ham messages (70.8 characters / 14.2 words), reflecting promotional calls-to-action, URLs, and prize claims.",
+    "Frequent Spam terms center on urgency, rewards, and contact instructions (call, free, txt, stop, text), whereas Ham messages reflect everyday conversational phrases (get, ok, go, got, know)."
+  ],
+  "figure_paths": {
+    "class_distribution": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\figures\\class_distribution.png",
+    "message_length_distribution": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\figures\\message_length_distribution.png",
+    "top_words_comparison": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\figures\\top_words_comparison.png"
+  }
+}

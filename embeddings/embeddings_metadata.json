@@ -1,0 +1,13 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "max_length": 128,
+  "batch_size": 32,
+  "pooling": "mean_attention_mask",
+  "device_used": "cpu",
+  "num_samples": 5160,
+  "embedding_dim": 768,
+  "dtype": "float32",
+  "fingerprint": "1cbe6147322d01a20bce4301d09951c21a93a401975d3fa5c7ce8a7aabcc6a38",
+  "embeddings_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\embeddings\\distilbert_embeddings.npy",
+  "loaded_from_cache": false
+}

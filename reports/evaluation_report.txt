@@ -1,0 +1,63 @@
+==============================================================================
+TRANSFORMER-BASED SMS SPAM DETECTION - MODEL EVALUATION REPORT
+==============================================================================
+Feature Extractor : DistilBERT (distilbert-base-uncased, attention-masked mean pooling)
+Train Samples     : 4128 (Ham=3614, Spam=514)
+Test Samples      : 1032 (Ham=904, Spam=128)
+Primary Metric    : Spam-Class F1-score
+
+Model Comparison Summary:
+              Model  Accuracy  Precision  Recall  F1-score  Train Time (s)  Prediction Time (s)
+Logistic Regression    0.9884     0.9677  0.9375    0.9524          0.2861               0.0082
+                SVM    0.9903     0.9917  0.9297    0.9597          7.2749               0.3686
+      Random Forest    0.9816     0.9910  0.8594    0.9205          4.1599               0.2025
+
+Best-Performing Model: SVM (Spam F1=0.9597, Accuracy=0.9903, Precision=0.9917, Recall=0.9297)
+
+Precision-Recall Trade-off Note:
+Because Ham messages heavily outnumber Spam messages, Accuracy alone can mask
+missed Spam (false negatives). Precision measures how many flagged Spam alerts are
+truly Spam (minimizing false alarms on legitimate SMS), while Recall measures how
+many actual Spam messages are caught. Spam-class F1 balances both.
+
+------------------------------------------------------------------------------
+Model: Logistic Regression
+Training Time: 0.2861s | Prediction Time: 0.0082s
+Confusion Matrix [[TN, FP], [FN, TP]]: [[900, 4], [8, 120]]
+
+              precision    recall  f1-score   support
+
+     Ham (0)     0.9912    0.9956    0.9934       904
+    Spam (1)     0.9677    0.9375    0.9524       128
+
+    accuracy                         0.9884      1032
+   macro avg     0.9795    0.9665    0.9729      1032
+weighted avg     0.9883    0.9884    0.9883      1032
+
+------------------------------------------------------------------------------
+Model: SVM
+Training Time: 7.2749s | Prediction Time: 0.3686s
+Confusion Matrix [[TN, FP], [FN, TP]]: [[903, 1], [9, 119]]
+
+              precision    recall  f1-score   support
+
+     Ham (0)     0.9901    0.9989    0.9945       904
+    Spam (1)     0.9917    0.9297    0.9597       128
+
+    accuracy                         0.9903      1032
+   macro avg     0.9909    0.9643    0.9771      1032
+weighted avg     0.9903    0.9903    0.9902      1032
+
+------------------------------------------------------------------------------
+Model: Random Forest
+Training Time: 4.1599s | Prediction Time: 0.2025s
+Confusion Matrix [[TN, FP], [FN, TP]]: [[903, 1], [18, 110]]
+
+              precision    recall  f1-score   support
+
+     Ham (0)     0.9805    0.9989    0.9896       904
+    Spam (1)     0.9910    0.8594    0.9205       128
+
+    accuracy                         0.9816      1032
+   macro avg     0.9857    0.9291    0.9550      1032
+weighted avg     0.9818    0.9816    0.9810      1032

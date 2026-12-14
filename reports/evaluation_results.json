@@ -1,0 +1,178 @@
+{
+  "primary_selection_metric": "f1_score",
+  "split_info": {
+    "test_size_ratio": 0.2,
+    "random_state": 42,
+    "train_size": 4128,
+    "train_ham": 3614,
+    "train_spam": 514,
+    "test_size": 1032,
+    "test_ham": 904,
+    "test_spam": 128
+  },
+  "best_model": {
+    "model_name": "SVM",
+    "accuracy": 0.9903100775193798,
+    "precision": 0.9916666666666667,
+    "recall": 0.9296875,
+    "f1_score": 0.9596774193548387
+  },
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.9883720930232558,
+      "precision": 0.967741935483871,
+      "recall": 0.9375,
+      "f1_score": 0.9523809523809523,
+      "confusion_matrix": [
+        [
+          900,
+          4
+        ],
+        [
+          8,
+          120
+        ]
+      ],
+      "train_time_sec": 0.2861,
+      "predict_time_sec": 0.0082,
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     Ham (0)     0.9912    0.9956    0.9934       904\n    Spam (1)     0.9677    0.9375    0.9524       128\n\n    accuracy                         0.9884      1032\n   macro avg     0.9795    0.9665    0.9729      1032\nweighted avg     0.9883    0.9884    0.9883      1032\n",
+      "classification_report_dict": {
+        "Ham": {
+          "precision": 0.9911894273127754,
+          "recall": 0.995575221238938,
+          "f1-score": 0.9933774834437086,
+          "support": 904.0
+        },
+        "Spam": {
+          "precision": 0.967741935483871,
+          "recall": 0.9375,
+          "f1-score": 0.9523809523809523,
+          "support": 128.0
+        },
+        "accuracy": 0.9883720930232558,
+        "macro avg": {
+          "precision": 0.9794656813983231,
+          "recall": 0.966537610619469,
+          "f1-score": 0.9728792179123305,
+          "support": 1032.0
+        },
+        "weighted avg": {
+          "precision": 0.988281211271981,
+          "recall": 0.9883720930232558,
+          "f1-score": 0.9882926423816613,
+          "support": 1032.0
+        }
+      },
+      "model_key": "logistic_regression",
+      "model_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\models\\logistic_regression.pkl",
+      "probability_method": "Logistic sigmoid (native predict_proba)"
+    },
+    {
+      "model_name": "SVM",
+      "accuracy": 0.9903100775193798,
+      "precision": 0.9916666666666667,
+      "recall": 0.9296875,
+      "f1_score": 0.9596774193548387,
+      "confusion_matrix": [
+        [
+          903,
+          1
+        ],
+        [
+          9,
+          119
+        ]
+      ],
+      "train_time_sec": 7.2749,
+      "predict_time_sec": 0.3686,
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     Ham (0)     0.9901    0.9989    0.9945       904\n    Spam (1)     0.9917    0.9297    0.9597       128\n\n    accuracy                         0.9903      1032\n   macro avg     0.9909    0.9643    0.9771      1032\nweighted avg     0.9903    0.9903    0.9902      1032\n",
+      "classification_report_dict": {
+        "Ham": {
+          "precision": 0.9901315789473685,
+          "recall": 0.9988938053097345,
+          "f1-score": 0.9944933920704846,
+          "support": 904.0
+        },
+        "Spam": {
+          "precision": 0.9916666666666667,
+          "recall": 0.9296875,
+          "f1-score": 0.9596774193548387,
+          "support": 128.0
+        },
+        "accuracy": 0.9903100775193798,
+        "macro avg": {
+          "precision": 0.9908991228070176,
+          "recall": 0.9642906526548672,
+          "f1-score": 0.9770854057126617,
+          "support": 1032.0
+        },
+        "weighted avg": {
+          "precision": 0.9903219774241806,
+          "recall": 0.9903100775193798,
+          "f1-score": 0.990175131888699,
+          "support": 1032.0
+        }
+      },
+      "model_key": "svm",
+      "model_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\models\\svm.pkl",
+      "probability_method": "Platt scaling via 5-fold CV (CalibratedClassifierCV + SVC)"
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.9815891472868217,
+      "precision": 0.990990990990991,
+      "recall": 0.859375,
+      "f1_score": 0.9205020920502092,
+      "confusion_matrix": [
+        [
+          903,
+          1
+        ],
+        [
+          18,
+          110
+        ]
+      ],
+      "train_time_sec": 4.1599,
+      "predict_time_sec": 0.2025,
+      "classification_report_text": "              precision    recall  f1-score   support\n\n     Ham (0)     0.9805    0.9989    0.9896       904\n    Spam (1)     0.9910    0.8594    0.9205       128\n\n    accuracy                         0.9816      1032\n   macro avg     0.9857    0.9291    0.9550      1032\nweighted avg     0.9818    0.9816    0.9810      1032\n",
+      "classification_report_dict": {
+        "Ham": {
+          "precision": 0.9804560260586319,
+          "recall": 0.9988938053097345,
+          "f1-score": 0.9895890410958904,
+          "support": 904.0
+        },
+        "Spam": {
+          "precision": 0.990990990990991,
+          "recall": 0.859375,
+          "f1-score": 0.9205020920502092,
+          "support": 128.0
+        },
+        "accuracy": 0.9815891472868217,
+        "macro avg": {
+          "precision": 0.9857235085248115,
+          "recall": 0.9291344026548672,
+          "f1-score": 0.9550455665730497,
+          "support": 1032.0
+        },
+        "weighted avg": {
+          "precision": 0.9817626883758237,
+          "recall": 0.9815891472868217,
+          "f1-score": 0.9810201171832478,
+          "support": 1032.0
+        }
+      },
+      "model_key": "random_forest",
+      "model_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\models\\random_forest.pkl",
+      "probability_method": "Ensemble vote proportion (native predict_proba)"
+    }
+  ],
+  "figure_paths": {
+    "model_comparison": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\figures\\model_comparison.png",
+    "confusion_matrices": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\figures\\confusion_matrices.png"
+  },
+  "csv_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\model_comparison.csv",
+  "report_path": "C:\\Users\\Deepika y\\OneDrive\\Desktop\\spam detections winter break\\reports\\evaluation_report.txt"
+}

@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score,Train Time (s),Prediction Time (s)
+Logistic Regression,0.9884,0.9677,0.9375,0.9524,0.2861,0.0082
+SVM,0.9903,0.9917,0.9297,0.9597,7.2749,0.3686
+Random Forest,0.9816,0.991,0.8594,0.9205,4.1599,0.2025
